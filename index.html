@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+
+    <title>Bluetooth King 👑 — 2011-15 Peak Era</title>
+    <meta name="description" content="The era when music travelled phone to phone over Bluetooth. Honey Singh's golden years, relived.">
+    <meta name="theme-color" content="#10100e">
+
+    <meta property="og:title" content="Bluetooth King">
+    <meta property="og:description" content="The era when music travelled phone to phone.">
+    <meta property="og:type" content="website">
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <main class="experience">
+
+        <!-- BACKGROUND PHOTO
+             Put your image at: assets/hero-bg.jpg
+             It will automatically get the dark/grainy "peak era" treatment from style.css -->
+        <div class="hero-bg" style="background-image: url('assets/hero-bg.jpg');"></div>
+
+        <header class="topbar">
+            <span>BLUETOOTH KING</span>
+            <span>PEAK ERA</span>
+        </header>
+
+        <section class="hero">
+
+            <div class="era-label">
+                <span>EST. 2011</span>
+                <span>THE GOLDEN ERA</span>
+                <span>2026 EDITION</span>
+            </div>
+
+            <h1 class="main-title">
+                BLUETOOTH
+                <span>KING</span>
+            </h1>
+
+            <p class="hero-line">
+                THE ERA WHEN MUSIC TRAVELLED<br>
+                PHONE TO PHONE.
+            </p>
+
+            <!-- CASSETTE -->
+            <div class="cassette-wrapper">
+
+                <div class="cassette" id="cassette">
+
+                    <div class="cassette-top">
+                        <span>BLUETOOTH KING</span>
+                        <span>001</span>
+                    </div>
+
+                    <div class="cassette-panel">
+
+                        <div class="cassette-label">
+                            <strong>PEAK ERA</strong>
+                            <small id="nowPlaying">HONEY SINGH</small>
+                        </div>
+
+                        <div class="cassette-controls">
+                            <button id="prevBtn" class="ctrl-btn" aria-label="Previous">⏮</button>
+                            <button id="playPauseBtn" class="ctrl-btn ctrl-main" aria-label="Play">▶</button>
+                            <button id="nextBtn" class="ctrl-btn" aria-label="Next">⏭</button>
+                        </div>
+
+                        <div class="progress-wrap">
+                            <span id="timeCurrent">0:00</span>
+                            <div class="progress-bar" id="progressBar">
+                                <div class="progress-fill" id="progressFill"></div>
+                            </div>
+                            <span id="timeTotal">0:00</span>
+                        </div>
+
+                    </div>
+
+                    <div class="tape-window">
+                        <div class="reel reel-left" id="reelLeft"><div></div></div>
+                        <div class="reel reel-right" id="reelRight"><div></div></div>
+                    </div>
+
+                    <div class="cassette-bottom">
+                        <span>HIGH BASS</span>
+                        <span>STEREO</span>
+                        <span>2011—2015</span>
+                    </div>
+
+                </div>
+
+            </div>
+
+            <!-- CONNECTION -->
+            <div class="connection">
+                <span class="connection-dot"></span>
+                <span id="connectionText">READY TO CONNECT</span>
+            </div>
+
+            <div class="button-row">
+                <button id="playlistBtn">VIEW PEAK ERA PLAYLIST</button>
+            </div>
+
+        </section>
+
+        <!-- PLAYLIST OVERLAY -->
+        <div class="playlist-overlay" id="playlistOverlay">
+            <div class="playlist-box">
+                <div class="playlist-top">
+                    <div>
+                        <span class="playlist-label">BLUETOOTH KING</span>
+                        <h2>PEAK ERA</h2>
+                    </div>
+                    <button id="closePlaylist">×</button>
+                </div>
+
+                <div class="playlist-line"></div>
+
+                <div class="playlist-list" id="playlistList">
+                    <!-- songs injected by script.js -->
+                </div>
+            </div>
+        </div>
+
+        <div id="youtubePlayerContainer">
+            <div id="youtubePlayer"></div>
+        </div>
+
+        <noscript>This one needs JavaScript to play — the player runs on the YouTube iframe under the hood.</noscript>
+
+    </main>
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>
