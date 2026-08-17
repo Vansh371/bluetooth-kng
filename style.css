@@ -522,3 +522,77 @@ body::after {
     .button-row { flex-direction: column; width: 100%; max-width: 280px; }
     #enterBtn, #playlistBtn { width: 100%; }
 }
+.youtube-music-corner {
+    position: fixed;
+    top: 68px;
+    right: 28px;
+
+    width: 42px;
+    height: 42px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    border: 1px solid rgba(238, 226, 200, 0.7);
+    border-radius: 50%;
+
+    background: rgba(16, 16, 14, 0.5);
+    color: #eee2c8;
+
+    text-decoration: none;
+    font-size: 14px;
+
+    backdrop-filter: blur(8px);
+    -webkit-backdrop-filter: blur(8px);
+
+    z-index: 20;
+
+    box-shadow:
+        0 0 0 3px rgba(238, 226, 200, 0.18),
+        0 0 14px rgba(238, 226, 200, 0.18);
+
+    transition:
+        transform 0.25s ease,
+        box-shadow 0.25s ease,
+        background 0.25s ease;
+}
+
+/* Outer second ring */
+.youtube-music-corner::before {
+    content: "";
+    position: absolute;
+
+    width: 52px;
+    height: 52px;
+
+    border: 1px solid rgba(238, 226, 200, 0.38);
+    border-radius: 50%;
+
+    pointer-events: none;
+}
+
+.youtube-music-corner:hover {
+    transform: scale(1.08);
+
+    background: rgba(200, 164, 102, 0.18);
+
+    box-shadow:
+        0 0 0 3px rgba(238, 226, 200, 0.22),
+        0 0 20px rgba(238, 226, 200, 0.3);
+}
+
+@media (max-width: 600px) {
+    .youtube-music-corner {
+        top: 62px;
+        right: 18px;
+        width: 38px;
+        height: 38px;
+        font-size: 12px;
+    }
+
+    .youtube-music-corner::before {
+        width: 48px;
+        height: 48px;
+    }
+}
